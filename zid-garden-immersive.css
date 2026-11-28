@@ -1,0 +1,13 @@
+/* LA BASIL PRIVATE GARDEN — direct immersive entry v1
+Append to the existing Zid custom CSS. Do not replace the full store stylesheet.
+Verified 390x844: iframe fills viewport, native fullscreen controls hidden,
+plant dialog opens/closes correctly. Reduced-motion animation: none.
+Homepage header and scrolling verified unaffected. */
+html:has(iframe[src*="/labasil-plant-care/"]){background:#202b25!important;overflow:hidden!important}
+body:has(iframe[src*="/labasil-plant-care/"]){margin:0!important;padding:0!important;height:100vh!important;height:100dvh!important;overflow:hidden!important;background:#202b25!important}
+body:has(iframe[src*="/labasil-plant-care/"]) *:not(iframe[src*="/labasil-plant-care/"]):not(:has(iframe[src*="/labasil-plant-care/"])){display:none!important}
+body:has(iframe[src*="/labasil-plant-care/"]) *:has(iframe[src*="/labasil-plant-care/"]){transform:none!important;filter:none!important;perspective:none!important;contain:none!important;clip-path:none!important;overflow:visible!important}
+body iframe[src*="/labasil-plant-care/"]{position:fixed!important;inset:0!important;z-index:2147483000!important;display:block!important;width:100%!important;max-width:none!important;height:100vh!important;height:100dvh!important;min-height:0!important;max-height:none!important;border:0!important;border-radius:0!important;margin:0!important;padding:0!important;background:#202b25;box-shadow:none!important;animation:lb-garden-arrive .36s ease-out both}
+@keyframes lb-garden-arrive{from{opacity:.65}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){body iframe[src*="/labasil-plant-care/"]{animation:none!important}}
+/* LA BASIL PRIVATE GARDEN END */
